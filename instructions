@@ -1,0 +1,22 @@
+2  git clone https://github.com/CloudTechDevOps/kubernetes-veeraops-ecommerce-microservices-app.git
+  503  rm -rf .git
+  504  cd kubernetes-veeraops-ecommerce-microservices-app/
+  505  git remote remove origin
+  506  git remote add origin https://github.com/pravalliika/k8s-ecommerce-microservices-cicd.git
+  507  git status
+  508  git add .
+  509  git commit -m "updated readme and push project"
+  510  git push origin
+  511  git push -u origin main
+  512  rm -rf .git
+  513  git init
+  514  git add .
+  515  git status
+  516  git commit -m "Feat:K8's"
+  517  git remote add origin https://github.com/pravalliika/k8s-ecommerce-microservices-cicd.git
+  518  git push --force origin main
+  519  git branch -m master main
+  520  git push --force origin main
+  521  git history
+  522  history
+
